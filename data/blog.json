@@ -17,8 +17,8 @@
     "body": "本文を段落ごとに配列で記述。各要素が1段落になります。"
   },
   "posts": [
-  ｛
-　　　"slug": "shoya-kajisaki-2026",
+   {
+      "slug": "shoya-kajisaki-2026",
       "date": "2026.12.03",
       "category": "BLOG",
       "title": "後悔",
